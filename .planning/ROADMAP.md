@@ -12,7 +12,7 @@ RunType is built in three coarse phases that follow the strict pipeline dependen
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: GPX Pipeline + Route Rendering** - User uploads a GPX file and sees their route rendered correctly as a silhouette on canvas
+- [x] **Phase 1: GPX Pipeline + Route Rendering** - User uploads a GPX file and sees their route rendered correctly as a silhouette on canvas (completed 2026-03-29)
 - [ ] **Phase 2: Text Layout + Customization** - User types text that flows inside the route shape in real-time with basic style controls
 - [ ] **Phase 3: AI Generation + Export** - User generates AI text from run stats and downloads the result as a PNG
 
@@ -33,7 +33,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 Plans:
 - [x] 01-01-PLAN.md — Scaffold Next.js project + all pipeline pure functions (types, store, parseGpx, projectCoords, simplifyPath, extractSilhouette, drawRoute)
 - [x] 01-02-PLAN.md — GPX upload UI: useGpxPipeline hook + GpxUploader component + app shell
-- [ ] 01-03-PLAN.md — Canvas rendering + run stats panel + final page layout + human verification
+- [x] 01-03-PLAN.md — Canvas rendering + run stats panel + final page layout + human verification
 
 ### Phase 2: Text Layout + Customization
 **Goal**: Users can type text that flows inside their route shape in real-time, with controls for font size, color, and font choice
@@ -65,6 +65,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. GPX Pipeline + Route Rendering | 0/3 | Not started | - |
+| 1. GPX Pipeline + Route Rendering | 3/3 | Complete   | 2026-03-29 |
 | 2. Text Layout + Customization | 0/? | Not started | - |
 | 3. AI Generation + Export | 0/? | Not started | - |
