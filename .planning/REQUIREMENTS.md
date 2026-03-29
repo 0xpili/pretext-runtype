@@ -9,16 +9,16 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### GPX Pipeline
 
-- [ ] **GPX-01**: User can upload a GPX file via drag-and-drop or file picker
-- [ ] **GPX-02**: System validates GPX format and shows clear error on invalid files
-- [ ] **GPX-03**: System parses GPS coordinates, handling track segment gaps correctly
-- [ ] **GPX-04**: System extracts run stats from GPX (distance, pace, elevation, date)
+- [x] **GPX-01**: User can upload a GPX file via drag-and-drop or file picker
+- [x] **GPX-02**: System validates GPX format and shows clear error on invalid files
+- [x] **GPX-03**: System parses GPS coordinates, handling track segment gaps correctly
+- [x] **GPX-04**: System extracts run stats from GPX (distance, pace, elevation, date)
 
 ### Route Rendering
 
-- [ ] **REND-01**: GPS coordinates are projected to 2D canvas space with correct aspect ratio
-- [ ] **REND-02**: Route silhouette/outline is computed and rendered visibly on canvas
-- [ ] **REND-03**: Silhouette produces per-line variable widths for pretext layout
+- [x] **REND-01**: GPS coordinates are projected to 2D canvas space with correct aspect ratio
+- [x] **REND-02**: Route silhouette/outline is computed and rendered visibly on canvas
+- [x] **REND-03**: Silhouette produces per-line variable widths for pretext layout
 
 ### Text Layout
 
@@ -81,13 +81,13 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| GPX-01 | Phase 1 | Pending |
-| GPX-02 | Phase 1 | Pending |
-| GPX-03 | Phase 1 | Pending |
-| GPX-04 | Phase 1 | Pending |
-| REND-01 | Phase 1 | Pending |
-| REND-02 | Phase 1 | Pending |
-| REND-03 | Phase 1 | Pending |
+| GPX-01 | Phase 1 | Complete |
+| GPX-02 | Phase 1 | Complete |
+| GPX-03 | Phase 1 | Complete |
+| GPX-04 | Phase 1 | Complete |
+| REND-01 | Phase 1 | Complete |
+| REND-02 | Phase 1 | Complete |
+| REND-03 | Phase 1 | Complete |
 | TEXT-01 | Phase 2 | Pending |
 | TEXT-02 | Phase 2 | Pending |
 | TEXT-03 | Phase 2 | Pending |

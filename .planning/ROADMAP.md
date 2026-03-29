@@ -31,7 +31,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Scaffold Next.js project + all pipeline pure functions (types, store, parseGpx, projectCoords, simplifyPath, extractSilhouette, drawRoute)
+- [x] 01-01-PLAN.md — Scaffold Next.js project + all pipeline pure functions (types, store, parseGpx, projectCoords, simplifyPath, extractSilhouette, drawRoute)
 - [ ] 01-02-PLAN.md — GPX upload UI: useGpxPipeline hook + GpxUploader component + app shell
 - [ ] 01-03-PLAN.md — Canvas rendering + run stats panel + final page layout + human verification
 
