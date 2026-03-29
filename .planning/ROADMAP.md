@@ -44,8 +44,12 @@ Plans:
   2. Text visibly fills the route shape using pretext's variable-width layout (not a simple rectangle)
   3. User can change text color, background color, font size, and font choice and see the canvas update
   4. Routes too narrow to hold readable text display a clear warning message
-**Plans**: TBD
-**UI hint**: yes
+**Plans**: 3 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Types + store extension + fonts module (TextStyle type, 6 store slices, FONT_OPTIONS with next/font objects)
+- [ ] 02-02-PLAN.md — Text engine: drawText.ts renderer (layoutNextLine loop) + useTextLayout.ts hook (debounced prepare)
+- [ ] 02-03-PLAN.md — UI integration: CustomizationPanel + CanvasView extension + ClientLayout sidebar layout + human verification
 
 ### Phase 3: AI Generation + Export
 **Goal**: Users can generate AI-written text from their run stats and download a crisp PNG suitable for social sharing
@@ -66,5 +70,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. GPX Pipeline + Route Rendering | 3/3 | Complete   | 2026-03-29 |
-| 2. Text Layout + Customization | 0/? | Not started | - |
+| 2. Text Layout + Customization | 0/3 | Not started | - |
 | 3. AI Generation + Export | 0/? | Not started | - |
