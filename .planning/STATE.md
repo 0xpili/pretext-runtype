@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-01-PLAN.md (scaffold + pipeline pure functions)
-last_updated: "2026-03-29T23:27:32.959Z"
+stopped_at: Completed 01-02-PLAN.md (GPX upload UI and pipeline hook)
+last_updated: "2026-03-29T23:30:48.107Z"
 last_activity: 2026-03-29
 progress:
   total_phases: 3
   completed_phases: 0
   total_plans: 3
-  completed_plans: 1
+  completed_plans: 2
   percent: 0
 ---
 
@@ -26,7 +26,7 @@ See: .planning/PROJECT.md (updated 2026-03-29)
 ## Current Position
 
 Phase: 01 (gpx-pipeline-route-rendering) — EXECUTING
-Plan: 2 of 3
+Plan: 3 of 3
 Status: Ready to execute
 Last activity: 2026-03-29
 
@@ -53,6 +53,7 @@ Progress: [░░░░░░░░░░] 0%
 
 *Updated after each plan completion*
 | Phase 01-gpx-pipeline-route-rendering P01 | 6min | 3 tasks | 11 files |
+| Phase 01-gpx-pipeline-route-rendering P02 | 2min | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -67,6 +68,8 @@ Recent decisions affecting current work:
 - Init: Next.js 16 + Zustand 5 + Tailwind v4 confirmed as stack
 - [Phase 01-gpx-pipeline-route-rendering]: Vitest with jsdom environment required for browser-API pipeline tests (@we-gold/gpxjs uses window.DOMParser internally)
 - [Phase 01-gpx-pipeline-route-rendering]: Dual-parse GPX pattern locked: @we-gold/gpxjs for stats, DOMParser for trkseg segment boundaries (library flattens segments)
+- [Phase 01-gpx-pipeline-route-rendering]: GpxUploader uses local dismissedError state to track dismissed errors without needing clearError setter on hook
+- [Phase 01-gpx-pipeline-route-rendering]: page.tsx uses next/dynamic with ssr:false because useGpxPipeline uses FileReader and OffscreenCanvas (browser-only APIs)
 
 ### Pending Todos
 
@@ -80,6 +83,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-29T23:27:32.957Z
-Stopped at: Completed 01-01-PLAN.md (scaffold + pipeline pure functions)
+Last session: 2026-03-29T23:30:48.104Z
+Stopped at: Completed 01-02-PLAN.md (GPX upload UI and pipeline hook)
 Resume file: None
