@@ -28,7 +28,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. The rendered route silhouette has correct aspect ratio and no phantom lines from GPS pauses
   4. Run stats (distance, pace, elevation, date) are extracted from the file and visible in the UI
   5. The silhouette produces scanline width data suitable for variable-width text layout
-**Plans**: TBD
+**Plans**: 3 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Next.js project + all pipeline pure functions (types, store, parseGpx, projectCoords, simplifyPath, extractSilhouette, drawRoute)
+- [ ] 01-02-PLAN.md — GPX upload UI: useGpxPipeline hook + GpxUploader component + app shell
+- [ ] 01-03-PLAN.md — Canvas rendering + run stats panel + final page layout + human verification
 
 ### Phase 2: Text Layout + Customization
 **Goal**: Users can type text that flows inside their route shape in real-time, with controls for font size, color, and font choice
@@ -60,6 +65,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. GPX Pipeline + Route Rendering | 0/? | Not started | - |
+| 1. GPX Pipeline + Route Rendering | 0/3 | Not started | - |
 | 2. Text Layout + Customization | 0/? | Not started | - |
 | 3. AI Generation + Export | 0/? | Not started | - |
