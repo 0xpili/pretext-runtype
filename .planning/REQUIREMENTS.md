@@ -1,0 +1,112 @@
+# Requirements: RunType
+
+**Defined:** 2026-03-29
+**Core Value:** A runner uploads a GPX route and instantly sees their text flowing inside its shape.
+
+## v1 Requirements
+
+Requirements for initial release. Each maps to roadmap phases.
+
+### GPX Pipeline
+
+- [ ] **GPX-01**: User can upload a GPX file via drag-and-drop or file picker
+- [ ] **GPX-02**: System validates GPX format and shows clear error on invalid files
+- [ ] **GPX-03**: System parses GPS coordinates, handling track segment gaps correctly
+- [ ] **GPX-04**: System extracts run stats from GPX (distance, pace, elevation, date)
+
+### Route Rendering
+
+- [ ] **REND-01**: GPS coordinates are projected to 2D canvas space with correct aspect ratio
+- [ ] **REND-02**: Route silhouette/outline is computed and rendered visibly on canvas
+- [ ] **REND-03**: Silhouette produces per-line variable widths for pretext layout
+
+### Text Layout
+
+- [ ] **TEXT-01**: User can type custom text in a textarea
+- [ ] **TEXT-02**: Text flows inside route silhouette using pretext's layoutNextLine with variable widths
+- [ ] **TEXT-03**: Text reflows in real-time as user edits (~100ms debounce)
+- [ ] **TEXT-04**: Narrow routes that can't hold text show a clear user-facing message
+
+### AI Generation
+
+- [ ] **AI-01**: User can toggle to AI-generated text based on run stats
+- [ ] **AI-02**: AI text is generated via OpenRouter API (server-side proxy)
+- [ ] **AI-03**: Generated text streams into the text layout in real-time
+
+### Customization
+
+- [ ] **CUST-01**: User can pick text color and background color
+- [ ] **CUST-02**: User can control font size (slider or presets)
+- [ ] **CUST-03**: User can choose from 3-5 curated Google Fonts
+
+### Export
+
+- [ ] **EXPO-01**: User can download result as PNG at 2x resolution (HiDPI)
+- [ ] **EXPO-02**: Run stats (distance, pace, elevation) are optionally overlaid on the PNG
+- [ ] **EXPO-03**: Export uses separate offscreen canvas for quality (not the preview canvas)
+
+## v2 Requirements
+
+Deferred to future release. Tracked but not in current roadmap.
+
+### Polish
+
+- **POL-01**: AI tone selector (motivational / reflective / funny)
+- **POL-02**: Mobile-responsive layout polish pass
+- **POL-03**: Preset color themes (dark, light, neon, earth)
+
+### Advanced
+
+- **ADV-01**: Animated text-flow export (video/GIF)
+- **ADV-02**: Multi-route collage view
+- **ADV-03**: LocalStorage save/resume for designs
+
+## Out of Scope
+
+Explicitly excluded. Documented to prevent scope creep.
+
+| Feature | Reason |
+|---------|--------|
+| Strava OAuth integration | Weeks of complexity for marginal UX gain; GPX export takes 15 seconds |
+| User accounts / persistence | Turns a 2-week tool into a 3-month product; stateless is a feature |
+| SVG export | PNG at 2x covers 99% of sharing/printing use cases |
+| Print ordering / fulfillment | Different business entirely |
+| Route planning / drawing | Different product; link to RouteDoodle instead |
+| Color gradient fills on text | Complex per-glyph rendering; solid color with themes covers aesthetic needs |
+| Social login | No backend = no purpose for auth |
+
+## Traceability
+
+Which phases cover which requirements. Updated during roadmap creation.
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| GPX-01 | - | Pending |
+| GPX-02 | - | Pending |
+| GPX-03 | - | Pending |
+| GPX-04 | - | Pending |
+| REND-01 | - | Pending |
+| REND-02 | - | Pending |
+| REND-03 | - | Pending |
+| TEXT-01 | - | Pending |
+| TEXT-02 | - | Pending |
+| TEXT-03 | - | Pending |
+| TEXT-04 | - | Pending |
+| AI-01 | - | Pending |
+| AI-02 | - | Pending |
+| AI-03 | - | Pending |
+| CUST-01 | - | Pending |
+| CUST-02 | - | Pending |
+| CUST-03 | - | Pending |
+| EXPO-01 | - | Pending |
+| EXPO-02 | - | Pending |
+| EXPO-03 | - | Pending |
+
+**Coverage:**
+- v1 requirements: 20 total
+- Mapped to phases: 0
+- Unmapped: 20
+
+---
+*Requirements defined: 2026-03-29*
+*Last updated: 2026-03-29 after initial definition*
