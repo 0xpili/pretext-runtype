@@ -81,32 +81,32 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| GPX-01 | - | Pending |
-| GPX-02 | - | Pending |
-| GPX-03 | - | Pending |
-| GPX-04 | - | Pending |
-| REND-01 | - | Pending |
-| REND-02 | - | Pending |
-| REND-03 | - | Pending |
-| TEXT-01 | - | Pending |
-| TEXT-02 | - | Pending |
-| TEXT-03 | - | Pending |
-| TEXT-04 | - | Pending |
-| AI-01 | - | Pending |
-| AI-02 | - | Pending |
-| AI-03 | - | Pending |
-| CUST-01 | - | Pending |
-| CUST-02 | - | Pending |
-| CUST-03 | - | Pending |
-| EXPO-01 | - | Pending |
-| EXPO-02 | - | Pending |
-| EXPO-03 | - | Pending |
+| GPX-01 | Phase 1 | Pending |
+| GPX-02 | Phase 1 | Pending |
+| GPX-03 | Phase 1 | Pending |
+| GPX-04 | Phase 1 | Pending |
+| REND-01 | Phase 1 | Pending |
+| REND-02 | Phase 1 | Pending |
+| REND-03 | Phase 1 | Pending |
+| TEXT-01 | Phase 2 | Pending |
+| TEXT-02 | Phase 2 | Pending |
+| TEXT-03 | Phase 2 | Pending |
+| TEXT-04 | Phase 2 | Pending |
+| AI-01 | Phase 3 | Pending |
+| AI-02 | Phase 3 | Pending |
+| AI-03 | Phase 3 | Pending |
+| CUST-01 | Phase 2 | Pending |
+| CUST-02 | Phase 2 | Pending |
+| CUST-03 | Phase 2 | Pending |
+| EXPO-01 | Phase 3 | Pending |
+| EXPO-02 | Phase 3 | Pending |
+| EXPO-03 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 20 total
-- Mapped to phases: 0
-- Unmapped: 20
+- Mapped to phases: 20
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-29*
-*Last updated: 2026-03-29 after initial definition*
+*Last updated: 2026-03-29 after roadmap creation*
