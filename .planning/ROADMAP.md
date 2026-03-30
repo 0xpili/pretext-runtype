@@ -48,7 +48,7 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Types + store extension + fonts module (TextStyle type, 6 store slices, FONT_OPTIONS with next/font objects)
-- [ ] 02-02-PLAN.md — Text engine: drawText.ts renderer (layoutNextLine loop) + useTextLayout.ts hook (debounced prepare)
+- [x] 02-02-PLAN.md — Text engine: drawText.ts renderer (layoutNextLine loop) + useTextLayout.ts hook (debounced prepare)
 - [ ] 02-03-PLAN.md — UI integration: CustomizationPanel + CanvasView extension + ClientLayout sidebar layout + human verification
 
 ### Phase 3: AI Generation + Export

@@ -23,9 +23,9 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Text Layout
 
 - [ ] **TEXT-01**: User can type custom text in a textarea
-- [ ] **TEXT-02**: Text flows inside route silhouette using pretext's layoutNextLine with variable widths
-- [ ] **TEXT-03**: Text reflows in real-time as user edits (~100ms debounce)
-- [ ] **TEXT-04**: Narrow routes that can't hold text show a clear user-facing message
+- [x] **TEXT-02**: Text flows inside route silhouette using pretext's layoutNextLine with variable widths
+- [x] **TEXT-03**: Text reflows in real-time as user edits (~100ms debounce)
+- [x] **TEXT-04**: Narrow routes that can't hold text show a clear user-facing message
 
 ### AI Generation
 
@@ -35,9 +35,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Customization
 
-- [ ] **CUST-01**: User can pick text color and background color
-- [ ] **CUST-02**: User can control font size (slider or presets)
-- [ ] **CUST-03**: User can choose from 3-5 curated Google Fonts
+- [x] **CUST-01**: User can pick text color and background color
+- [x] **CUST-02**: User can control font size (slider or presets)
+- [x] **CUST-03**: User can choose from 3-5 curated Google Fonts
 
 ### Export
 
@@ -89,15 +89,15 @@ Which phases cover which requirements. Updated during roadmap creation.
 | REND-02 | Phase 1 | Complete |
 | REND-03 | Phase 1 | Complete |
 | TEXT-01 | Phase 2 | Pending |
-| TEXT-02 | Phase 2 | Pending |
-| TEXT-03 | Phase 2 | Pending |
-| TEXT-04 | Phase 2 | Pending |
+| TEXT-02 | Phase 2 | Complete |
+| TEXT-03 | Phase 2 | Complete |
+| TEXT-04 | Phase 2 | Complete |
 | AI-01 | Phase 3 | Pending |
 | AI-02 | Phase 3 | Pending |
 | AI-03 | Phase 3 | Pending |
-| CUST-01 | Phase 2 | Pending |
-| CUST-02 | Phase 2 | Pending |
-| CUST-03 | Phase 2 | Pending |
+| CUST-01 | Phase 2 | Complete |
+| CUST-02 | Phase 2 | Complete |
+| CUST-03 | Phase 2 | Complete |
 | EXPO-01 | Phase 3 | Pending |
 | EXPO-02 | Phase 3 | Pending |
 | EXPO-03 | Phase 3 | Pending |

@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 02-01-PLAN.md (TextStyle type, fonts.ts, store text/style slices)
-last_updated: "2026-03-30T10:44:33.654Z"
+stopped_at: Completed 02-02-PLAN.md (drawText.ts renderer + useTextLayout hook)
+last_updated: "2026-03-30T12:39:03.461Z"
 last_activity: 2026-03-30
 progress:
   total_phases: 3
   completed_phases: 1
   total_plans: 6
-  completed_plans: 4
+  completed_plans: 5
   percent: 0
 ---
 
@@ -26,7 +26,7 @@ See: .planning/PROJECT.md (updated 2026-03-29)
 ## Current Position
 
 Phase: 02 (text-layout-customization) — EXECUTING
-Plan: 2 of 3
+Plan: 3 of 3
 Status: Ready to execute
 Last activity: 2026-03-30
 
@@ -56,6 +56,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 01-gpx-pipeline-route-rendering P02 | 2min | 2 tasks | 4 files |
 | Phase 01-gpx-pipeline-route-rendering P03 | 1 | 2 tasks | 4 files |
 | Phase 02-text-layout-customization P01 | 8 | 3 tasks | 4 files |
+| Phase 02-text-layout-customization P02 | 12 | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -75,6 +76,8 @@ Recent decisions affecting current work:
 - [Phase 01-gpx-pipeline-route-rendering]: ClientLayout pattern required by Next.js 16: ssr:false dynamic imports must live inside a 'use client' component
 - [Phase 02-text-layout-customization]: FONT_OPTIONS values use fontObject.style.fontFamily not raw strings — ensures canvas uses correct next/font-registered family name
 - [Phase 02-text-layout-customization]: src/lib/fonts.ts shared module pattern — single source for font objects accessible to both layout.tsx (server) and client components
+- [Phase 02-text-layout-customization]: drawText sets ctx.font before fillText using same string as prepareWithSegments — ensures canvas rendering font matches measured glyph widths
+- [Phase 02-text-layout-customization]: useTextLayout test avoids @testing-library/react (not installed) — uses vitest module mock for shape validation, grep checks for behavioral contracts
 
 ### Pending Todos
 
@@ -88,6 +91,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-30T10:44:33.651Z
-Stopped at: Completed 02-01-PLAN.md (TextStyle type, fonts.ts, store text/style slices)
+Last session: 2026-03-30T12:39:03.457Z
+Stopped at: Completed 02-02-PLAN.md (drawText.ts renderer + useTextLayout hook)
 Resume file: None
