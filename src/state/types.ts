@@ -13,3 +13,11 @@ export type ParsedGpx = {
 export type CanvasPoint = { x: number; y: number }
 export type ProjectedSegment = CanvasPoint[]
 export type ScanlineSpan = { y: number; xLeft: number; xRight: number }
+
+export type TextStyle = {
+  text: string
+  fontSize: number
+  fontFamily: string
+  textColor: string
+  bgColor: string
+}
