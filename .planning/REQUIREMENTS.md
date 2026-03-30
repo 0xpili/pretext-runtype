@@ -22,7 +22,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Text Layout
 
-- [ ] **TEXT-01**: User can type custom text in a textarea
+- [x] **TEXT-01**: User can type custom text in a textarea
 - [x] **TEXT-02**: Text flows inside route silhouette using pretext's layoutNextLine with variable widths
 - [x] **TEXT-03**: Text reflows in real-time as user edits (~100ms debounce)
 - [x] **TEXT-04**: Narrow routes that can't hold text show a clear user-facing message
@@ -88,7 +88,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | REND-01 | Phase 1 | Complete |
 | REND-02 | Phase 1 | Complete |
 | REND-03 | Phase 1 | Complete |
-| TEXT-01 | Phase 2 | Pending |
+| TEXT-01 | Phase 2 | Complete |
 | TEXT-02 | Phase 2 | Complete |
 | TEXT-03 | Phase 2 | Complete |
 | TEXT-04 | Phase 2 | Complete |

@@ -13,7 +13,7 @@ RunType is built in three coarse phases that follow the strict pipeline dependen
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: GPX Pipeline + Route Rendering** - User uploads a GPX file and sees their route rendered correctly as a silhouette on canvas (completed 2026-03-29)
-- [ ] **Phase 2: Text Layout + Customization** - User types text that flows inside the route shape in real-time with basic style controls
+- [x] **Phase 2: Text Layout + Customization** - User types text that flows inside the route shape in real-time with basic style controls (completed 2026-03-30)
 - [ ] **Phase 3: AI Generation + Export** - User generates AI text from run stats and downloads the result as a PNG
 
 ## Phase Details
@@ -49,7 +49,7 @@ Plans:
 Plans:
 - [x] 02-01-PLAN.md — Types + store extension + fonts module (TextStyle type, 6 store slices, FONT_OPTIONS with next/font objects)
 - [x] 02-02-PLAN.md — Text engine: drawText.ts renderer (layoutNextLine loop) + useTextLayout.ts hook (debounced prepare)
-- [ ] 02-03-PLAN.md — UI integration: CustomizationPanel + CanvasView extension + ClientLayout sidebar layout + human verification
+- [x] 02-03-PLAN.md — UI integration: CustomizationPanel + CanvasView extension + ClientLayout sidebar layout + human verification
 
 ### Phase 3: AI Generation + Export
 **Goal**: Users can generate AI-written text from their run stats and download a crisp PNG suitable for social sharing
@@ -70,5 +70,5 @@ Phases execute in numeric order: 1 → 2 → 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. GPX Pipeline + Route Rendering | 3/3 | Complete   | 2026-03-29 |
-| 2. Text Layout + Customization | 0/3 | Not started | - |
+| 2. Text Layout + Customization | 3/3 | Complete   | 2026-03-30 |
 | 3. AI Generation + Export | 0/? | Not started | - |
